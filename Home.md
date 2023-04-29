@@ -2,20 +2,25 @@
 
 ### file formats
 
-- BDF: https://font.tomchen.org/bdf_spec
-- adobe .bdf 2.2 spec: https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf
-- x11 .xbm spec: https://en.wikipedia.org/wiki/X_BitMap
-- x11 .xpm spec: https://en.wikipedia.org/wiki/X_PixMap
-- microsoft windows .fon spec: https://web.archive.org/web/20080115184921/http://support.microsoft.com/kb/65123
-- microsoft windows .bmp spec: https://en.wikipedia.org/wiki/BMP_file_format
+- .bdf(official; 2.2 final): https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf
+- .bdf: https://font.tomchen.org/bdf_spec
+- .pcf: https://en.wikipedia.org/wiki/Portable_Compiled_Format
+- .xbm: https://en.wikipedia.org/wiki/X_BitMap
+- .xpm: https://en.wikipedia.org/wiki/X_PixMap
+- .fon: https://web.archive.org/web/20080115184921/http://support.microsoft.com/kb/65123
+- .bmp: https://en.wikipedia.org/wiki/BMP_file_format
+- .ico: https://en.wikipedia.org/wiki/ICO_(file_format)
+- .icns: https://en.wikipedia.org/wiki/Apple_Icon_Image_format
 
 ### 2D graphics
 
 - https://skia.org/
 - https://www.cairographics.org/
 - https://learn.microsoft.com/ko-kr/windows/win32/direct2d/direct2d-portal
+- https://www.libsdl.org/
 - https://blend2d.com/
 - https://github.com/memononen/nanovg
+- https://github.com/onecoolx/picasso
 
 ## Korean bitmap fonts
 
