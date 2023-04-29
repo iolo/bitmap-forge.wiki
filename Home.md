@@ -1,5 +1,6 @@
 ## links(not yet sorted)
 
+- https://eond.com/font/432376
 - https://neodgm.dalgona.dev/
 - https://font.tomchen.org/bdf_spec
 - https://github.com/exqt/pixel-font-maker
@@ -7,9 +8,14 @@
 - https://zikbakguru.itch.io/einstein-bacon-machine
 - https://github.com/bakyeono/bitmap-font
 - https://github.com/iolo/monoon
-- adobe bdf 2.2 spec: https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf
-- https://en.wikipedia.org/wiki/X_BitMap
-- https://en.wikipedia.org/wiki/X_PixMap
+- adobe .bdf 2.2 spec: https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf
+- x11 .xbm spec: https://en.wikipedia.org/wiki/X_BitMap
+- x11 .xpm spec: https://en.wikipedia.org/wiki/X_PixMap
+- microsoft windows .fon spec: https://web.archive.org/web/20080115184921/http://support.microsoft.com/kb/65123
+- microsfot windows .bmp spec: https://en.wikipedia.org/wiki/BMP_file_format
+- https://github.com/JohnDDuncanIII/macfonts
+- https://github.com/bzotto/ClassicMacTypography
+- https://bzotto.medium.com/hidden-sheep-and-mac-typography-archaeology-efce770da76c
 - https://github.com/topics/bitmap-font-generator
 - https://github.com/vladimirgamalyan/fontbm
 - https://github.com/SilenceLeo/snowb-bmf
