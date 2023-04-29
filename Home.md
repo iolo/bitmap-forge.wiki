@@ -12,16 +12,6 @@
 - .ico: https://en.wikipedia.org/wiki/ICO_(file_format)
 - .icns: https://en.wikipedia.org/wiki/Apple_Icon_Image_format
 
-### 2D graphics
-
-- https://skia.org/
-- https://www.cairographics.org/
-- https://learn.microsoft.com/ko-kr/windows/win32/direct2d/direct2d-portal
-- https://www.libsdl.org/
-- https://blend2d.com/
-- https://github.com/memononen/nanovg
-- https://github.com/onecoolx/picasso
-
 ## Korean bitmap fonts
 
 - 네오 둥근모 TTF: https://neodgm.dalgona.dev/
@@ -31,6 +21,23 @@
 - 한글 비트맵 폰트 모음: https://github.com/hurss/fonts
 - 한글 조합형 비트맵 폰트 출력기(GameMaker): https://github.com/TandyRum1024/hangul-johab-render-gms
 - 한글 조합형 비트맵 폰트 출력기(Clojure/LWJGL): https://github.com/bakyeono/bitmap-font
+
+### 2D graphics
+
+- https://skia.org/
+- https://www.cairographics.org/
+- https://learn.microsoft.com/ko-kr/windows/win32/gdi/windows-gdi
+- https://learn.microsoft.com/ko-kr/windows/win32/gdiplus/-gdiplus-gdi-start
+- https://learn.microsoft.com/ko-kr/windows/win32/direct2d/direct2d-portal
+- https://www.libsdl.org/
+- https://liballeg.org/
+- https://en.wikipedia.org/wiki/QuickDraw
+- https://en.wikipedia.org/wiki/QuickDraw_GX
+- https://en.wikipedia.org/wiki/Borland_Graphics_Interface
+- https://blend2d.com/
+- https://github.com/memononen/nanovg
+- https://github.com/onecoolx/picasso
+
 
 ## not yet sorted
 
