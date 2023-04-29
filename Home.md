@@ -1,9 +1,10 @@
 ## links(not yet sorted)
 
-- https://eond.com/font/432376
-- https://neodgm.dalgona.dev/
 - https://font.tomchen.org/bdf_spec
 - https://github.com/exqt/pixel-font-maker
+- https://eond.com/font/432376
+- https://github.com/hurss/fonts
+- https://neodgm.dalgona.dev/
 - https://github.com/TandyRum1024/hangul-johab-render-gms
 - https://zikbakguru.itch.io/einstein-bacon-machine
 - https://github.com/bakyeono/bitmap-font
